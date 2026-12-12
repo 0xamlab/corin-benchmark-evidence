@@ -1,6 +1,6 @@
 # Corin Official Agentic Benchmark Evidence (`v2026.12.12`)
 
-Public execution artifacts, official evaluator outputs, sealed construction recordings, validated trajectory archives, and SHA-256 digests for **Corin** (`v0.8.8`, Corin AI — [https://corin.ai](https://corin.ai), `corin@corin.ai`) across five official agentic benchmarks:
+Public execution artifacts, official evaluator outputs, sealed construction recordings, validated trajectory archives, and SHA-256 digests for **Corin** (`v0.8.8`, Corin AI — [https://corin.ai](https://corin.ai), `hello@corin.ai`) across five official agentic benchmarks:
 
 1. **CMU TheAgentCompany `v1.0.0`** (`175 / 175` tasks): **`65.91%` Official Composite Score** · **`97 / 175` (`55.43%`) Perfect Completions** · `$0.38/task`
 2. **Microsoft STATE-Bench `v0.8.1`** (`150` test tasks × `5` runs = `750` trajectories): **`75.33%` Task `pass@1`** · **`64.00%` Official `pass^5`** · `4.21/5.0` Mean UX (`state_bench_v0.8.1_gpt54`)
