@@ -1,0 +1,77 @@
+{
+  "organization": "Corin AI",
+  "website": "https://corin.ai",
+  "contact": "corin@corin.ai",
+  "corin_version": "v0.8.8",
+  "corin_commit": "f27d1026cf84dc476638363c288f3f9f6dc75f8e",
+  "release_tag": "v2026.12.12",
+  "generated_date": "2026-12-12",
+  "benchmarks": {
+    "the_agent_company": {
+      "version": "1.0.0",
+      "upstream_commit": "TheAgentCompany/TheAgentCompany@98b68ef",
+      "tasks": 175,
+      "perfect_completions": "97/175 (55.43%)",
+      "official_composite_score_pct": 65.91,
+      "avg_steps": 10.63,
+      "avg_agent_cost_usd": 0.38,
+      "agent_models": {
+        "openai/gpt-6.2-sol": 173,
+        "deepseek/deepseek-v3.2": 2
+      },
+      "environment_and_evaluator_llm": "gpt-4o-2024-08-06",
+      "memory_isolation": "Fresh container and fresh Workspace Memory namespace per task; zero evaluator access"
+    },
+    "state_bench": {
+      "version": "0.8.1",
+      "upstream_commit": "microsoft/STATE-Bench@9f947e1",
+      "protocol_id": "state_bench_v0.8.1_gpt54",
+      "track": "Main Track",
+      "tasks_x_runs": "150 test tasks x 5 runs = 750 trajectories",
+      "task_pass_at_1_pct": 75.33,
+      "task_pass_hat_5_pct": 64.0,
+      "mean_ux_score": 4.21,
+      "agent_model": "openai/gpt-6.2-sol (medium reasoning)",
+      "memory_isolation": "Zero training-set learning artifacts; working-memory scratchpad isolated and cleared before every single task and run (run1..run5)"
+    },
+    "hyper_tau": {
+      "version": "1.0.2",
+      "upstream_commit": "sierra-research/hyper-tau-bench@210a903",
+      "runner_image": "tau2-construction-runtime:contract-v7 (ec08d4634592)",
+      "harness": "Corin Architect v2.8.0",
+      "developer_models": {
+        "anthropic/claude-opus-5.5": 43,
+        "openai/gpt-6.1-terra": 10
+      },
+      "tasks": 53,
+      "scores": {
+        "overall": 27.98,
+        "airline": 51.08,
+        "retail": 60.2,
+        "telecom": 40.87,
+        "banking": 16.29
+      },
+      "build_time_min": 6.42,
+      "build_cost_usd": 2.62,
+      "serve_credit_ratio": 0.59
+    },
+    "tau_bench": {
+      "version": "1.0.1 task frame (evaluated at d922290 with byte-identical v1.0.1 task definitions)",
+      "tasks_x_trials": "375 tasks (50 airline, 114 retail, 114 telecom, 97 banking_knowledge_97) x 4 trials = 1,500 trajectories",
+      "packages": [
+        "corin-memory-router_corin-ai_2026-12-12 (Core 3: Airline 84.50% / Retail 84.65% / Telecom 91.89% Pass^1; user_sim gpt-4.1-2025-04-14)",
+        "corin-memory-router-banking_corin-ai_2026-12-12 (Banking Knowledge 97: 40.72% Pass^1 / 26.80% Pass^4; AllTools; user_sim gpt-5.2)"
+      ],
+      "macro_4_domain_pass_1_pct": 75.44,
+      "macro_4_domain_pass_4_pct": 63.7
+    },
+    "bfcl_v4": {
+      "upstream_commit": "ShishirPatil/gorilla@6ea5797",
+      "cases": "5,106 / 5,106 (all_scoring)",
+      "overall_acc_pct": 85.92,
+      "multi_turn_acc_pct": 78.0,
+      "tool_abstention_irrelevance_pct": 93.5,
+      "registered_model_id": "corin-memory-router-v4"
+    }
+  }
+}
